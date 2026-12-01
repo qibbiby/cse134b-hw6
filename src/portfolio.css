@@ -818,6 +818,108 @@ canvas {
     animation-duration: 0.4s;
 }
 
+/*
+    GITHUB REPOSITORY VIEWER
+*/
+
+.github-section {
+    margin-top: 2rem;
+}
+
+github-repos {
+    display: block;
+}
+
+#github-controls {
+    display: flex;
+    gap: 1rem;
+    margin: 1.25rem 0;
+}
+
+#github-controls[hidden] {
+    display: none;
+}
+
+#github-controls > div {
+    flex: 1;
+    min-width: 0;
+}
+
+#github-controls select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.75rem;
+    font-family: var(--font-stack);
+    font-size: 1rem;
+    color: var(--text-light);
+    background-color: var(--input-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+#github-controls select:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 4px;
+}
+
+.github-repo-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.github-repo-card {
+    padding: 1.25rem;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.github-repo-card h3 {
+    font-size: 1.1rem;
+    margin: 0 0 0.5rem;
+}
+
+.github-repo-card h3 a,
+.github-repo-card h3 a:visited {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.github-repo-card h3 a:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+
+.github-repo-card p {
+    margin: 0.5rem 0;
+}
+
+.github-repo-meta,
+.github-repo-updated {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.github-status {
+    color: var(--text-muted);
+}
+
+.github-status[data-state="error"] {
+    color: var(--error-text);
+    background-color: var(--error-bg);
+    border: 1px solid var(--error-border);
+    padding: 0.75rem;
+    border-radius: 6px;
+}
+
+github-repos button:disabled {
+    opacity: 0.5;
+    cursor: wait;
+    transform: none;
+}
 
 /* Mobile Responsive Adjustment */
 @media (max-width: 650px) {
@@ -889,6 +991,14 @@ canvas {
 
     .no-js-form {
         padding: 1rem;
+    }
+
+    #github-controls {
+        flex-direction: column;
+    }
+
+    .github-repo-list {
+        grid-template-columns: 1fr;
     }
 }
 

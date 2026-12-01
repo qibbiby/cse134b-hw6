@@ -2,6 +2,8 @@
 layout: layout.njk
 title: Projects
 permalink: /projects.html
+scripts:
+    - /github-repos.js
 ---
 
 <section>
@@ -76,4 +78,60 @@ permalink: /projects.html
             </footer>
         </section>
     </article>
+</section>
+
+<section class="github-section">
+    <h2>GitHub Repositories</h2>
+
+    <p>
+        Explore my public repositories, including personal projects,
+        coursework and programming experiments.
+    </p>
+
+    <div id="github-controls" hidden>
+        <div>
+            <label for="repo-sort">Sort by</label>
+
+            <select id="repo-sort">
+                <option value="updated">Recently updated</option>
+                <option value="stars">Most stars</option>
+                <option value="name">Name (A–Z)</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="repo-language">Language</label>
+
+            <select id="repo-language">
+                <option value="all">All languages</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="TypeScript">TypeScript</option>
+                <option value="Python">Python</option>
+                <option value="Java">Java</option>
+                <option value="C">C</option>
+                <option value="C++">C++</option>
+                <option value="Jupyter Notebook">Jupyter Notebook</option>
+            </select>
+        </div>
+    </div>
+
+    <github-repos
+        username="qibbiby"
+        sort="updated"
+        language="all">
+
+        <p>
+            Enable JavaScript to browse repositories directly
+            on this page.
+        </p>
+
+    </github-repos>
+
+    <p>
+        <a href="https://github.com/qibbiby?tab=repositories">
+            View all repositories on GitHub &rarr;
+        </a>
+    </p>
 </section>
