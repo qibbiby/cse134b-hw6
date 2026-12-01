@@ -298,9 +298,10 @@ progress {
     accent-color: var(--primary-color);
 }
 
-/* 
+/*
     RUNNING CARDS
 */
+
 .running-card {
     display: flex;
     justify-content: space-between;
@@ -311,23 +312,37 @@ progress {
 .running-content {
     flex: 1;
     min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.running-content > * {
+    margin: 0;
 }
 
 .running-content h2 {
-    margin-top: 0.25rem;
-    margin-bottom: 0.5rem;
     color: var(--primary-color);
 }
 
+.running-card .race-title,
+.running-card .race-title:visited {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.running-card .race-title:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+
 .race-date {
-    margin: 0;
     font-style: italic;
     color: var(--text-muted);
 }
 
 .race-location {
     color: var(--text-muted);
-    margin-bottom: 0;
 }
 
 .running-media {
