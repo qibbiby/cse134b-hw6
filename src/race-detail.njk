@@ -1,0 +1,56 @@
+---
+layout: layout.njk
+pagination:
+    data: races
+    size: 1
+    alias: race
+permalink: "/running/{{ race.slug }}/index.html"
+eleventyComputed:
+    title: "{{ race.title }}"
+---
+
+<section>
+    <p>
+        <a href="/running.html">&larr; Back to Running Journey</a>
+    </p>
+
+    <h1>{{ race.title }}</h1>
+
+    <p class="race-date">
+        <time datetime="{{ race.date }}">
+            {{ race.displayDate }}
+        </time>
+    </p>
+
+    <p class="race-location">{{ race.location }}</p>
+
+    <article class="card">
+        <h2>Race Results</h2>
+
+        <dl>
+            <dt>Distance</dt>
+            <dd>{{ race.distance }}</dd>
+
+            <dt>Finishing Time</dt>
+            <dd>{{ race.time }}</dd>
+
+            <dt>Average Pace</dt>
+            <dd>{{ race.pace }}</dd>
+        </dl>
+
+        <figure>
+            <img src="{{ race.image }}"
+                alt="{{ race.imageAlt }}"
+                class="race-detail-media"
+                width="710"
+                height="400">
+
+            <figcaption>{{ race.imageAlt }}</figcaption>
+        </figure>
+    </article>
+
+    <article class="card">
+        <h2>Race Recap</h2>
+        <p>{{ race.description }}</p>
+    </article>
+</section>

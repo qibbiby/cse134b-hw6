@@ -7,62 +7,45 @@ permalink: /running.html
 <section>
     <h1>Running Journey</h1>
 
-    <article class="card running-card">
-        <section class="running-content">
-            <p class="race-date">
-                <time datetime="2025-09-28">September 28, 2025</time>
-            </p>
-            <h2>Vitality London 10000</h2>
-            <p>
-                <strong>Distance:</strong> <span>10km</span> &bull;
-                <strong>Time:</strong> <span>49:20</span> &bull;
-                <strong>Pace:</strong> <span>4:54/km</span>
-            </p>
-            <p class="race-location">London, United Kingdom</p>
-        </section>
+    {% for race in races %}
+        <article class="card running-card">
+            <section class="running-content">
+                <p class="race-date">
+                    <time datetime="{{ race.date }}">
+                        {{ race.displayDate }}
+                    </time>
+                </p>
 
-        <picture>
-            <img src="/assets/vitality.jpg" alt="Vitality London Finish line" class="running-media" width="355" height="200">
-        </picture>
-    </article>
+                <h2>
+                    <a href="/running/{{ race.slug }}/">
+                        {{ race.title }}
+                    </a>
+                </h2>
 
-    <article class="card running-card">
-        <section class="running-content">
-            <p class="race-date">
-                <time datetime="2025-08-02">August 2, 2025</time>
-            </p>
-            <h2>Monopoly Run Malaysia</h2>
-            <p>
-                <strong>Distance:</strong> <span>10km</span> &bull;
-                <strong>Time:</strong> <span>46:56</span> &bull;
-                <strong>Pace:</strong> <span>4:42/km</span>
-            </p>
-            <p class="race-location">Elmina, Kuala Lumpur</p>
-        </section>
+                <p>
+                    <strong>Distance:</strong> <span>{{ race.distance }}</span> &bull;
+                    <strong>Time:</strong> <span>{{ race.time }}</span> &bull;
+                    <strong>Pace:</strong> <span>{{ race.pace }}</span>
+                </p>
 
-        <picture>
-            <img src="/assets/monopoly-run.jpg" alt="Monopoly run Malaysia finish line" class="running-media" width="355" height="200">
-        </picture>
-    </article>
+                <p class="race-location">{{ race.location }}</p>
 
-    <article class="card running-card">
-        <section class="running-content">
-            <p class="race-date">
-                <time datetime="2025-01-05">January 5, 2025</time>
-            </p>
-            <h2>London Victoria Park Half Marathon</h2>
-            <p>
-                <strong>Distance:</strong> <span>21.1km</span> &bull;
-                <strong>Time:</strong> <span>1:43:25</span> &bull;
-                <strong>Pace:</strong> <span>4:54/km</span>
-            </p>
-            <p class="race-location">London, United Kingdom</p>
-        </section>
+                <p>{{ race.summary }}</p>
 
-        <picture>
-            <img src="/assets/victoria.jpg" alt="London Victoria Park Run" class="running-media" width="355" height="200">
-        </picture>
-    </article>
+                <a href="/running/{{ race.slug }}/">
+                    View race details
+                </a>
+            </section>
+
+            <picture>
+                <img src="{{ race.image }}"
+                    alt="{{ race.imageAlt }}"
+                    class="running-media"
+                    width="355"
+                    height="200">
+            </picture>
+        </article>
+    {% endfor %}
 
     <article class="card plan-card">
         <h2>Race-Day Execution Plan</h2>

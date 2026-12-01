@@ -1,0 +1,58 @@
+[
+    {
+        "slug": "victoria-park-2026",
+        "title": "London Victoria Park 10K",
+        "date": "2026-01-04",
+        "displayDate": "January 4, 2026",
+        "distance": "10km",
+        "time": "55:08",
+        "pace": "5:28/km",
+        "location": "London, United Kingdom",
+        "image": "/assets/victoria10k.jpg",
+        "imageAlt": "London Victoria Park 10K",
+        "summary": "A 10km park run in London Victoria Park.",
+        "description": "Paced my friend who flew over from Pennsylvania for his 10K personal best."
+    },
+    {
+        "slug": "vitality-london",
+        "title": "Vitality London 10000",
+        "date": "2025-09-28",
+        "displayDate": "September 28, 2025",
+        "distance": "10km",
+        "time": "49:20",
+        "pace": "4:54/km",
+        "location": "London, United Kingdom",
+        "image": "/assets/vitality.jpg",
+        "imageAlt": "Vitality London Finish line",
+        "summary": "A 10km road race in London.",
+        "description": "Completed the Vitality London 10000 with a finishing time of 49 minutes and 20 seconds."
+    },
+    {
+        "slug": "monopoly-run",
+        "title": "Monopoly Run Malaysia",
+        "date": "2025-08-02",
+        "displayDate": "August 2, 2025",
+        "distance": "10km",
+        "time": "46:56",
+        "pace": "4:42/km",
+        "location": "Elmina, Kuala Lumpur",
+        "image": "/assets/monopoly-run.jpg",
+        "imageAlt": "Monopoly run Malaysia finish line",
+        "summary": "A 10km road race in Elmina, Malaysia.",
+        "description": "Completed the Monopoly Run Malaysia in 46 minutes and 56 seconds, averaging a pace of approximately 4:42 per kilometre."
+    },
+    {
+        "slug": "victoria-park",
+        "title": "London Victoria Park Half Marathon",
+        "date": "2025-01-05",
+        "displayDate": "January 5, 2025",
+        "distance": "21.1km",
+        "time": "1:43:25",
+        "pace": "4:54/km",
+        "location": "London, United Kingdom",
+        "image": "/assets/victoria.jpg",
+        "imageAlt": "London Victoria Park Run",
+        "summary": "A half marathon at Victoria Park in London.",
+        "description": "Completed the London Victoria Park Half Marathon in 1 hour, 43 minutes and 25 seconds, maintaining an average pace of approximately 4:54 per kilometre."
+    }
+]
