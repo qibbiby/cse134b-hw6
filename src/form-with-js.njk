@@ -1,0 +1,69 @@
+---
+layout: layout.njk
+title: Contact Form (with JS)
+permalink: /form-with-js.html
+scripts:
+    - /form.js
+---
+
+<section>
+    <h1>Contact Form</h1>
+
+    <form class="card no-js-form js-form" action="https://httpbin.org/post" method="post">
+        <fieldset>
+            <legend>Send a Message</legend>
+            <p><small>Fields marked with <span class="required">*</span> are required.</small></p>
+
+            <label for="name">
+                Name<span class="required">*</span>
+            </label>
+
+            <input type="text" id="name" name="name"
+                autocomplete="name"
+                placeholder="type name here"
+                aria-describedby="error-list"
+                required minlength="1" maxlength="100">
+
+            <label for="email">
+                Email<span class="required">*</span>
+            </label>
+
+            <input type="email" id="email" name="email"
+                autocomplete="email"
+                placeholder="type email here"
+                aria-describedby="error-list"
+                required>
+
+            <label for="comments">
+                Comments<span class="required">*</span>
+            </label>
+
+            <textarea id="comments" name="comments"
+                rows="4"
+                placeholder="type feedback here"
+                aria-describedby="error-list comments-info"
+                minlength="10" maxlength="10000"
+                required></textarea>
+
+            <input type="hidden" id="possible_bot"
+                name="possible_bot" value="true">
+
+            <input type="hidden" id="form-errors"
+                name="form-errors" value="[]">
+
+            <section id="js-feedback" hidden>
+                <section aria-live="polite">
+                    <h2>Errors</h2>
+                    <ul id="error-list"></ul>
+                </section>
+
+                <section aria-live="polite">
+                    <h2>Information</h2>
+                    <p id="comments-info"></p>
+                </section>
+            </section>
+
+            <button type="submit">send</button>
+        </fieldset>
+    </form>
+</section>
