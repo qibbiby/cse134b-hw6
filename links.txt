@@ -1,4 +1,4 @@
 https://github.com/qibbiby/cse134b-hw6
 https://real-finalo.netlify.app/
-https://real-finalo.netlify.app/projects
 https://real-finalo.netlify.app/running
+https://real-finalo.netlify.app/projects
