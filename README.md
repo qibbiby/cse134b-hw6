@@ -22,7 +22,12 @@ This project is my final portfolio website for CSE 134B. The website uses Eleven
 
 ### Environment
 
-**Node.js version tested:** `v22.20.0`
+
+Node version: 22.20.0
+
+Node.js version: v22.20.0
+
+Tested using Node.js 22.20.0.
 
 ### Install Dependencies
 
